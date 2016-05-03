@@ -22,7 +22,7 @@
 | 0x4251d2     | TPI_MD2     | (TPI_MD2?) |
 | 0x425986     | TPOUT       | (TPOUT___?) |
 | 0x426ba2     | SEQU        | (SEQU?) |
-| 0x430ab8     | OPTION      | (OPTION?) |
+| 0x430ab8     | [[OPTION|mod_option]] | (OPTION?) |
 | 0x430b2c     | ST          | Sample Translator |
 | 0x43ebc4     | GEN_MAN     | General management |
 | 0x463bb4     | TURBO_D     | (TURBO_D?) |

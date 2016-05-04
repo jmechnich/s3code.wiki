@@ -17,7 +17,7 @@ All modules in ROM have the following structure:
     * `3` register open function in ESCB structure
 
 
-### [[Core Modules|mod_core]]
+### [[Core Modules]]
 
 ### [[Display Modules|mod_disp]]
 

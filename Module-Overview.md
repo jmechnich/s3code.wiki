@@ -19,5 +19,5 @@ All modules in ROM have the following structure:
 
 ### [[Core Modules]]
 
-### [[Display Modules|mod_disp]]
+### [[Display Modules]]
 

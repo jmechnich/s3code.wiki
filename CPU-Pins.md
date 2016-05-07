@@ -1,73 +1,73 @@
 |Pin    | F1     | F2     | Level | Remarks |
 |------:|--------|--------|-------|---------|
-|1-27   | A1-A23 |        | High  | A1-A20 connected, A21-A23 not used |
-|30-48  | D15-D1 |        | High  | All connected |
+|1-27   | __A1-A23__ |        | High  | A1-A20 connected, A21-A23 not used |
+|30-48  | __D15-D1__ |        | High  | All connected |
 |49     | /CTS3  | SPRXD  | High  | Not used |
-|50     | /CD1   | L1SY1  | High  | Not used |
-|51     | /CTS1  | L1GR   | High  | Not used |
-|52     | RXD1   | L1RXD  | High  | RXD1 Midi & Keyboard Data Bus |
-|53     | RXD2   | PA0    | High  | RXD2 Midi & Keyboard Data Bus |
-|54     | TXD2   | PA1    | Float | TXD2 Midi & Keyboard Data Bus |
-|55     | RCLK2  | PA2    | Float | Clock Calendar SCLK |
-|56     | TLCK2  | PA3    | Float | Clock Calendar I/O |
-|58     | /CTS2  | PA4    | High  | EEPROM CS |
-|59     | /RTS2  | PA5    | High  | EEPROM SK |
-|60     | /CD2   | PA6    | High  | EEPROM Data In |
-|61     | SDS2   | PA7    | High  | EEPROM Data Out |
-|63     | RXD3   | PA8    | N.C.  | |
-|64     | TXD3   | PA9    | N.C.  | |
-|65     | RCLK3  | PA10   | Float | RES |
-|66     | TCLK3  | PA11   | High  | DREV|
-|68     |        | PA12   | Float | Clock Calendar RST |
-|69     | /DREQ  | PA13   | High  | Floppy Controller DMA |
-|70     | /DACK  | PA14   | High  | Floppy Controller DACK |
-|71     | /DONE  | PA15   | High  | Floppy Controller TC |
+|50     | __/CD1__   | L1SY1  | High  | Not used |
+|51     | __/CTS1__  | L1GR   | High  | Not used |
+|52     | __RXD1__   | L1RXD  | High  | RXD1 Midi & Keyboard Data Bus |
+|53     | __RXD2__   | PA0    | High  | RXD2 Midi & Keyboard Data Bus |
+|54     | __TXD2__   | PA1    | Float | TXD2 Midi & Keyboard Data Bus |
+|55     | RCLK2  | __PA2__    | Float | Clock Calendar SCLK |
+|56     | TLCK2  | __PA3__    | Float | Clock Calendar I/O |
+|58     | /CTS2  | __PA4__    | High  | EEPROM CS |
+|59     | /RTS2  | __PA5__    | High  | EEPROM SK |
+|60     | /CD2   | __PA6__    | High  | EEPROM Data In |
+|61     | SDS2   | __PA7__    | High  | EEPROM Data Out |
+|63     | RXD3   | __PA8__    | N.C.  | |
+|64     | TXD3   | __PA9__    | N.C.  | |
+|65     | RCLK3  | __PA10__   | Float | RES |
+|66     | TCLK3  | __PA11__   | High  | DREV|
+|68     |        | __PA12__   | Float | Clock Calendar RST |
+|69     | __/DREQ__  | PA13   | High  | Floppy Controller DMA |
+|70     | __/DACK__  | PA14   | High  | Floppy Controller DACK |
+|71     | __/DONE__  | PA15   | High  | Floppy Controller TC |
 |72     | /FRZ   |        | High  | Not used |
 |73     | DISCPU |        | High  | Not used |
 |74     | BUSW   |        | High  | Not used |
 |77     | /CD3   | SPCLK  | High  | GREV |
 |78     | /RTS3  | SPTXD  | N.C.  | |
-|79     | /RTS1  | L1RQ   | N.C.  | |
-|80     | TXD1   | L1TXD  | Float | TXD1 Midi & Keyboard Data Bus |
-|81     | TCLK1  | L1SY0  | N.C.  | |
-|82     | RCLK1  | L1CLK  | N.C.  | |
-|85     | /DTACK |        | High  | /DTACK |
+|79     | __/RTS1__  | L1RQ   | N.C.  | |
+|80     | __TXD1__   | L1TXD  | Float | TXD1 Midi & Keyboard Data Bus |
+|81     | __TCLK1__  | L1SY0  | N.C.  | |
+|82     | __RCLK1__  | L1CLK  | N.C.  | |
+|85     | __/DTACK__ |        | High  | /DTACK |
 |86     | /BCLR  |        | High  | Not used |
 |87     | /BG    |        | High  | Not used |
 |88     | /BGACK |        | High  | Not used |
 |90     | /BR    |        | High  | Not used |
-|91     | /HALT  |        | High  | Power-on circuit |
-|92     | /RESET |        | High  | Power-on circuit |
+|91     | __/HALT__  |        | High  | Power-on circuit |
+|92     | __/RESET__ |        | High  | Power-on circuit |
 |93     | /AVEC  | /IOUT0 | High  | Not used |
 |94     | /BERR  |        | High  | Not used |
-|95     | /IPL2  | /IRQ7  | High  | Not used |
-|96     | /IPL1  | /IRQ6  | High  | Not used |
-|97     | /IPL0  | /IRQ1  | High  | Not used |
-|98     | CLK0   |        | Float | CLK0, Floppy, RAM
-|100    | EXTAL  |        | Low   | 16 MHz System Clock |
-|101    | XTAL   |        | Low   | 16 MHz System Clock |
-|103    | R//W   |        | High  | /WR,/RD Floppy Controller |
-|104    | /AS    |        | High  | /AS RAM, Floppy Controller |
-|105    | /LDS   | /DS    | High  | /LDS |
-|106    | /UDS   | A0     | High  | /UDS |
-|108    | /IACK7 | PB0    | Float | IC45 B7 -> ACK |
-|109    | /IACK6 | PB1    | Float | D1,D2 Midi & Keyboard Data Bus |
-|110    | /IACK1 | PB2    | Float | IC57-B Q -> A/D1,2 |
-|111    | TIN1   | PB3    | Float | YSC LCD Controller Data Bus |
-|113    | /TOUT1 | PB4    | N.C.  | |
-|114    | TIN2   | PB5    | Float | SYNR |
-|115    | /TOU2  | PB6    | N.C.  | |
-|117    | /WDOG  | PB7    | High  | VLCO LCD Controller Data Bus |
-|118    |        | PB8    | High  | Floppy Controller IRQ |
-|119    |        | PB9    | High  | /DAV |
-|120    |        | PB10   | High  | IC9-A Q -> A/D1,2 |
-|121    |        | PB11   | High  | INT |
+|95     | /IPL2  | __/IRQ7__  | High  | Not used |
+|96     | /IPL1  | __/IRQ6__  | High  | Not used |
+|97     | /IPL0  | __/IRQ1__  | High  | Not used |
+|98     | __CLK0__   |        | Float | CLK0, Floppy, RAM
+|100    | __EXTAL__  |        | Low   | 16 MHz System Clock |
+|101    | __XTAL__   |        | Low   | 16 MHz System Clock |
+|103    | __R//W__   |        | High  | /WR,/RD Floppy Controller |
+|104    | __/AS__    |        | High  | /AS RAM, Floppy Controller |
+|105    | __/LDS__   | /DS    | High  | /LDS |
+|106    | __/UDS__   | A0     | High  | /UDS |
+|108    | /IACK7 | __PB0__    | Float | IC45 B7 -> ACK |
+|109    | /IACK6 | __PB1__    | Float | D1,D2 Midi & Keyboard Data Bus |
+|110    | /IACK1 | __PB2__    | Float | IC57-B Q -> A/D1,2 |
+|111    | TIN1   | __PB3__    | Float | YSC LCD Controller Data Bus |
+|113    | /TOUT1 | __PB4__    | N.C.  | |
+|114    | TIN2   | __PB5__    | Float | SYNR |
+|115    | __/TOU2__  | PB6    | N.C.  | |
+|117    | /WDOG  | __PB7__    | High  | VLCO LCD Controller Data Bus |
+|118    |        | __PB8__    | High  | Floppy Controller IRQ |
+|119    |        | __PB9__    | High  | /DAV |
+|120    |        | __PB10__   | High  | IC9-A Q -> A/D1,2 |
+|121    |        | __PB11__   | High  | INT |
 |122    | IAC    |        | N.C.  | |
 |123    | /RMC   | /IOUT1 | N.C.  | |
-|124    | /CS3   |        | Float | /CS3 |
-|125    | /CS2   |        | Float | /CS2 |
-|127    | /CS1   |        | Float | /CS1 RAM |
-|128    | /CS0   | /IOUT2 | Float | /CS0 ROM |
+|124    | __/CS3__   |        | Float | /CS3 |
+|125    | __/CS2__   |        | Float | /CS2 |
+|127    | __/CS1__   |        | Float | /CS1 RAM |
+|128    | __/CS0__   | /IOUT2 | Float | /CS0 ROM |
 |129    | FC2    |        | High  | Not used |
 |130    | FC1    |        | High  | Not used |
 |132    | FC0    |        | High  | Not used |

@@ -13,7 +13,7 @@
 | 0x413c44     | DISK        | (DISK,FAT) |
 | 0x41ac38     | MIDI1       | (MIDI1?) |
 | 0x41b7c6     | MIDI2       | (MIDI2?) |
-| 0x41c35a     | MON2        | (Fonts, display, provides trap #5) |
+| 0x41c35a     | [[MON2|Module MON2]] | (Fonts, display, provides trap #5) |
 | 0x4209ea     | KEYS2,LED1  | (keys, leds?) |
 | 0x4226cc     | KEYBD_1     | (keyboard?) |
 | 0x4231a8     | CTRLIN1     | (ctrlin1?) |

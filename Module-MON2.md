@@ -44,6 +44,7 @@
 | mon2_status          | 0x41CF26 |
 | mon2_main            | 0x41D09C |
 | mon2_frame2rect      | 0x41D0F6 |
+| API_1A_5             | 0x41D13E |
 | g_copy_to            | 0x41D36E |
 | g_copy_from          | 0x41D420 |
 | g_drawtext           | 0x41D72A |

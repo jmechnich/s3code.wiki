@@ -1,5 +1,7 @@
-Welcome to the s3code wiki!
+## MIOS
 
 [[Module Overview]]
+
+## Hardware
 
 [[CPU Pins]]
